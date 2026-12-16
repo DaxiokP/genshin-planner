@@ -64,6 +64,8 @@ export const WeaponSelectionModal: React.FC<WeaponSelectionModalProps> = ({
   React.useEffect(() => {
     if (replaceMode) {
       setViewMode('all');
+    } else {
+      setViewMode('owned');
     }
   }, [replaceMode]);
 

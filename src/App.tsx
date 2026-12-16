@@ -24,6 +24,7 @@ import { CharactersTab } from './components/tabs/CharactersTab';
 import { WeaponsTab } from './components/tabs/WeaponsTab';
 import { InventoryTab } from './components/tabs/InventoryTab';
 import { syncPlannedItemsWithGoodImport } from './utils/plannerImportSync';
+import { replaceCustomWeaponPlan } from './utils/weaponReplaceHelpers';
 import { AccountSettingsTab } from './components/tabs/AccountSettingsTab';
 import { CustomItemModal } from './components/CustomItemModal';
 import {
@@ -945,38 +946,9 @@ function App() {
         onSelect={(idx, key) => {
           setIsWeaponSelectModalOpen(false);
           if (replaceMode && replaceTargetId) {
-            setPlannedItems(prev => {
-              return prev.map(p => {
-                if (p.id === replaceTargetId) {
-                  const existingWeapon = weapons[idx];
-                  const currentLevel = existingWeapon?.level || 1;
-                  const currentAscension = existingWeapon?.ascension || 0;
-
-                  const desiredLevel = Math.max(p.desired.level, currentLevel);
-                  const desiredAscension = Math.max(p.desired.ascension, currentAscension);
-
-                  return {
-                    ...p,
-                    key: existingWeapon.key,
-                    weaponIndex: idx,
-                    custom: false,
-                    customName: undefined,
-                    customRarity: undefined,
-                    customWeaponType: undefined,
-                    customMaterials: undefined,
-                    current: {
-                      level: currentLevel,
-                      ascension: currentAscension
-                    },
-                    desired: {
-                      level: desiredLevel,
-                      ascension: desiredAscension
-                    }
-                  };
-                }
-                return p;
-              });
-            });
+            setPlannedItems(prev =>
+              replaceCustomWeaponPlan(prev, replaceTargetId, idx, key, weapons)
+            );
             setReplaceMode(false);
             setReplaceTargetId(null);
           } else if (idx === -1 && key) {
@@ -984,9 +956,11 @@ function App() {
             const nextIdx = customWeapons.length > 0
               ? Math.min(...customWeapons.map(p => p.weaponIndex)) - 1
               : -1;
+            setOpenedTargetFromPlanner(false);
             setSelectedWeaponIndexForTarget(nextIdx);
             setSelectedWeaponKeyForTarget(key);
-          } else {
+          } else if (weapons[idx]) {
+            setOpenedTargetFromPlanner(false);
             setSelectedWeaponIndexForTarget(idx);
             setSelectedWeaponKeyForTarget(weapons[idx].key);
           }
@@ -1022,11 +996,15 @@ function App() {
           setSelectedWeaponKeyForTarget(null);
         }}
         onReplaceWithExisting={() => {
+          const targetPlan =
+            plannedItems.find(p => p.type === 'weapon' && p.weaponIndex === selectedWeaponIndexForTarget) ||
+            plannedItems.find(p => p.type === 'weapon' && p.key === selectedWeaponKeyForTarget);
           setReplaceMode(true);
-          setReplaceTargetId(plannedItems.find(p => p.key === selectedWeaponKeyForTarget)?.id || null);
+          setReplaceTargetId(targetPlan ? (targetPlan.id || `weapon:${targetPlan.weaponIndex}`) : null);
           setIsWeaponSelectModalOpen(true);
           setSelectedWeaponIndexForTarget(null);
           setSelectedWeaponKeyForTarget(null);
+          setOpenedTargetFromPlanner(false);
         }}
         onAccept={(planned) => {
           setPlannedItems(prev => {
