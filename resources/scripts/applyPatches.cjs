@@ -271,7 +271,34 @@ const assetJobs = [
   { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_113093.png', dest: 'public/icons/113093.png', fallback: 'public/icons/113001.png' },
   { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_112158.png', dest: 'public/icons/112158.png', fallback: 'public/icons/112001.png' },
   { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_112159.png', dest: 'public/icons/112159.png', fallback: 'public/icons/112002.png' },
-  { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_112160.png', dest: 'public/icons/112160.png', fallback: 'public/icons/112003.png' }
+  { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_112160.png', dest: 'public/icons/112160.png', fallback: 'public/icons/112003.png' },
+  // 7.3 Characters & Namecards & Splash Arts
+  { url: 'https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Anastasya.png', dest: 'public/characters/Anastasya.png', fallback: 'public/characters/Shenhe.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Danica.png', dest: 'public/characters/Danica.png', fallback: 'public/characters/Keqing.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Anastasya.png', dest: 'public/splash_arts/Anastasya.png', fallback: 'public/splash_arts/Shenhe.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Danica.png', dest: 'public/splash_arts/Danica.png', fallback: 'public/splash_arts/Keqing.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/namecard/UI_NameCardPic_Anastasya_P.png', dest: 'public/namecards/Anastasya.png', fallback: 'public/namecards/Shenhe.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/namecard/UI_NameCardPic_Danica_P.png', dest: 'public/namecards/Danica.png', fallback: 'public/namecards/Keqing.png' },
+  // 7.3 Weapons
+  { url: 'https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Ullr.png', dest: 'public/weapons/Bow_Ullr.png', fallback: 'public/weapons/Bow_Hunters.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Anchor.png', dest: 'public/weapons/Claymore_Anchor.png', fallback: 'public/weapons/Claymore_Aniki.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_NatlanEventVennessa.png', dest: 'public/weapons/Claymore_NatlanEventVennessa.png', fallback: 'public/weapons/Claymore_Aniki.png' },
+  // 7.3 Materials
+  { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_113094.png', dest: 'public/icons/113094.png', fallback: 'public/icons/112122.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_113095.png', dest: 'public/icons/113095.png', fallback: 'public/icons/112122.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_113096.png', dest: 'public/icons/113096.png', fallback: 'public/icons/112122.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/UI_ItemIcon_113097.png', dest: 'public/icons/113097.png', fallback: 'public/icons/113001.png' },
+  // 7.3 Artifacts
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_4.png', dest: 'public/artifacts/UI_RelicIcon_15049_4.png', fallback: 'public/artifacts/UI_RelicIcon_15014_4.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_2.png', dest: 'public/artifacts/UI_RelicIcon_15049_2.png', fallback: 'public/artifacts/UI_RelicIcon_15014_2.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_5.png', dest: 'public/artifacts/UI_RelicIcon_15049_5.png', fallback: 'public/artifacts/UI_RelicIcon_15014_5.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_1.png', dest: 'public/artifacts/UI_RelicIcon_15049_1.png', fallback: 'public/artifacts/UI_RelicIcon_15014_1.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_3.png', dest: 'public/artifacts/UI_RelicIcon_15049_3.png', fallback: 'public/artifacts/UI_RelicIcon_15014_3.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_4.png', dest: 'public/artifacts/UI_RelicIcon_15050_4.png', fallback: 'public/artifacts/UI_RelicIcon_15014_4.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_2.png', dest: 'public/artifacts/UI_RelicIcon_15050_2.png', fallback: 'public/artifacts/UI_RelicIcon_15014_2.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_5.png', dest: 'public/artifacts/UI_RelicIcon_15050_5.png', fallback: 'public/artifacts/UI_RelicIcon_15014_5.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_1.png', dest: 'public/artifacts/UI_RelicIcon_15050_1.png', fallback: 'public/artifacts/UI_RelicIcon_15014_1.png' },
+  { url: 'https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_3.png', dest: 'public/artifacts/UI_RelicIcon_15050_3.png', fallback: 'public/artifacts/UI_RelicIcon_15014_3.png' }
 ];
 
 // Artifact Relics

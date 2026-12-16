@@ -1145,5 +1145,35 @@
       "filename_goblet": "UI_RelicIcon_15048_1",
       "filename_circlet": "UI_RelicIcon_15048_3"
     }
+  },
+  "EpochalAdvent": {
+    "name": "Epochal Advent",
+    "icons": {
+      "flower": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_4.png",
+      "plume": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_2.png",
+      "sands": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_5.png",
+      "goblet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_1.png",
+      "circlet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_3.png",
+      "filename_flower": "UI_RelicIcon_15049_4",
+      "filename_plume": "UI_RelicIcon_15049_2",
+      "filename_sands": "UI_RelicIcon_15049_5",
+      "filename_goblet": "UI_RelicIcon_15049_1",
+      "filename_circlet": "UI_RelicIcon_15049_3"
+    }
+  },
+  "EmpyreanSojourn": {
+    "name": "Empyrean Sojourn",
+    "icons": {
+      "flower": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_4.png",
+      "plume": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_2.png",
+      "sands": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_5.png",
+      "goblet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_1.png",
+      "circlet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_3.png",
+      "filename_flower": "UI_RelicIcon_15050_4",
+      "filename_plume": "UI_RelicIcon_15050_2",
+      "filename_sands": "UI_RelicIcon_15050_5",
+      "filename_goblet": "UI_RelicIcon_15050_1",
+      "filename_circlet": "UI_RelicIcon_15050_3"
+    }
   }
 }

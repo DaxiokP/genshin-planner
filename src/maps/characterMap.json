@@ -1132,5 +1132,23 @@
     "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png",
     "id": "Valeriy",
     "version": "7.2"
+  },
+  "Anastasya": {
+    "name": "Anastasya",
+    "rarity": 5,
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Anastasya.png",
+    "id": "Anastasya",
+    "version": "7.3"
+  },
+  "Danica": {
+    "name": "Danica",
+    "rarity": 5,
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Danica.png",
+    "id": "Danica",
+    "version": "7.3"
   }
 }

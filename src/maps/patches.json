@@ -1,5 +1,5 @@
 {
-  "version": "7.2",
+  "version": "7.3",
   "characters": {
     "Sandrone": {
       "name": "Sandrone",
@@ -63,6 +63,24 @@
       "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png",
       "id": "Valeriy",
       "version": "7.2"
+    },
+    "Anastasya": {
+      "name": "Anastasya",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Anastasya.png",
+      "id": "Anastasya",
+      "version": "7.3"
+    },
+    "Danica": {
+      "name": "Danica",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Danica.png",
+      "id": "Danica",
+      "version": "7.3"
     }
   },
   "characterRequirements": {
@@ -387,7 +405,7 @@
           {
             "key": "philosophiesofvagrancy",
             "name": "Philosophies of Vagrancy",
-            "count": 38
+            "count": 16
           },
           {
             "key": "precisiondriveshaft",
@@ -728,7 +746,7 @@
           {
             "key": "philosophiesofcharity",
             "name": "Philosophies of Charity",
-            "count": 38
+            "count": 16
           },
           {
             "key": "etherealcrystalscalestone",
@@ -1069,7 +1087,7 @@
           {
             "key": "philosophiesoffortitude",
             "name": "Philosophies of Fortitude",
-            "count": 38
+            "count": 16
           },
           {
             "key": "primechimericnexus",
@@ -2452,6 +2470,688 @@
           }
         ]
       }
+    },
+    "Anastasya": {
+      "ascension": {
+        "1": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 20000
+          },
+          {
+            "key": "shivadajadesliver",
+            "name": "Shivada Jade Sliver",
+            "count": 1
+          },
+          {
+            "key": "fairywormwood",
+            "name": "Fairy Wormwood",
+            "count": 3
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 3
+          }
+        ],
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 40000
+          },
+          {
+            "key": "shivadajadefragment",
+            "name": "Shivada Jade Fragment",
+            "count": 3
+          },
+          {
+            "key": "shatteredstabilityanchor",
+            "name": "Shattered Stability Anchor",
+            "count": 2
+          },
+          {
+            "key": "fairywormwood",
+            "name": "Fairy Wormwood",
+            "count": 10
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 15
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 60000
+          },
+          {
+            "key": "shivadajadefragment",
+            "name": "Shivada Jade Fragment",
+            "count": 6
+          },
+          {
+            "key": "shatteredstabilityanchor",
+            "name": "Shattered Stability Anchor",
+            "count": 4
+          },
+          {
+            "key": "fairywormwood",
+            "name": "Fairy Wormwood",
+            "count": 20
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 12
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 80000
+          },
+          {
+            "key": "shivadajadechunk",
+            "name": "Shivada Jade Chunk",
+            "count": 3
+          },
+          {
+            "key": "shatteredstabilityanchor",
+            "name": "Shattered Stability Anchor",
+            "count": 8
+          },
+          {
+            "key": "fairywormwood",
+            "name": "Fairy Wormwood",
+            "count": 30
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 18
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 100000
+          },
+          {
+            "key": "shivadajadechunk",
+            "name": "Shivada Jade Chunk",
+            "count": 6
+          },
+          {
+            "key": "shatteredstabilityanchor",
+            "name": "Shattered Stability Anchor",
+            "count": 12
+          },
+          {
+            "key": "fairywormwood",
+            "name": "Fairy Wormwood",
+            "count": 45
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 12
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 120000
+          },
+          {
+            "key": "shivadajadegemstone",
+            "name": "Shivada Jade Gemstone",
+            "count": 6
+          },
+          {
+            "key": "shatteredstabilityanchor",
+            "name": "Shattered Stability Anchor",
+            "count": 20
+          },
+          {
+            "key": "fairywormwood",
+            "name": "Fairy Wormwood",
+            "count": 60
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 24
+          }
+        ]
+      },
+      "talents": {
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 12500
+          },
+          {
+            "key": "teachingsofcharity",
+            "name": "Teachings of Charity",
+            "count": 3
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 6
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 17500
+          },
+          {
+            "key": "guidetocharity",
+            "name": "Guide to Charity",
+            "count": 2
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 3
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 25000
+          },
+          {
+            "key": "guidetocharity",
+            "name": "Guide to Charity",
+            "count": 4
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 4
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 30000
+          },
+          {
+            "key": "guidetocharity",
+            "name": "Guide to Charity",
+            "count": 6
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 6
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 37500
+          },
+          {
+            "key": "guidetocharity",
+            "name": "Guide to Charity",
+            "count": 9
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 9
+          }
+        ],
+        "7": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 120000
+          },
+          {
+            "key": "philosophiesofcharity",
+            "name": "Philosophies of Charity",
+            "count": 4
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 4
+          },
+          {
+            "key": "effulgentillusionscrown",
+            "name": "Effulgent Illusion's Crown",
+            "count": 1
+          }
+        ],
+        "8": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 260000
+          },
+          {
+            "key": "philosophiesofcharity",
+            "name": "Philosophies of Charity",
+            "count": 6
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 6
+          },
+          {
+            "key": "effulgentillusionscrown",
+            "name": "Effulgent Illusion's Crown",
+            "count": 1
+          }
+        ],
+        "9": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 450000
+          },
+          {
+            "key": "philosophiesofcharity",
+            "name": "Philosophies of Charity",
+            "count": 12
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 9
+          },
+          {
+            "key": "effulgentillusionscrown",
+            "name": "Effulgent Illusion's Crown",
+            "count": 2
+          }
+        ],
+        "10": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 700000
+          },
+          {
+            "key": "philosophiesofcharity",
+            "name": "Philosophies of Charity",
+            "count": 16
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 12
+          },
+          {
+            "key": "effulgentillusionscrown",
+            "name": "Effulgent Illusion's Crown",
+            "count": 2
+          },
+          {
+            "key": "crownofinsight",
+            "name": "Crown of Insight",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "Danica": {
+      "ascension": {
+        "1": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 20000
+          },
+          {
+            "key": "vajradaamethystsliver",
+            "name": "Vajrada Amethyst Sliver",
+            "count": 1
+          },
+          {
+            "key": "flockingweed",
+            "name": "Flockingweed",
+            "count": 3
+          },
+          {
+            "key": "etherealglimmershard",
+            "name": "Ethereal Glimmershard",
+            "count": 3
+          }
+        ],
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 40000
+          },
+          {
+            "key": "vajradaamethystfragment",
+            "name": "Vajrada Amethyst Fragment",
+            "count": 3
+          },
+          {
+            "key": "damagedflint",
+            "name": "Damaged Flint",
+            "count": 2
+          },
+          {
+            "key": "flockingweed",
+            "name": "Flockingweed",
+            "count": 10
+          },
+          {
+            "key": "etherealglimmershard",
+            "name": "Ethereal Glimmershard",
+            "count": 15
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 60000
+          },
+          {
+            "key": "vajradaamethystfragment",
+            "name": "Vajrada Amethyst Fragment",
+            "count": 6
+          },
+          {
+            "key": "damagedflint",
+            "name": "Damaged Flint",
+            "count": 4
+          },
+          {
+            "key": "flockingweed",
+            "name": "Flockingweed",
+            "count": 20
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 12
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 80000
+          },
+          {
+            "key": "vajradaamethystchunk",
+            "name": "Vajrada Amethyst Chunk",
+            "count": 3
+          },
+          {
+            "key": "damagedflint",
+            "name": "Damaged Flint",
+            "count": 8
+          },
+          {
+            "key": "flockingweed",
+            "name": "Flockingweed",
+            "count": 30
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 18
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 100000
+          },
+          {
+            "key": "vajradaamethystchunk",
+            "name": "Vajrada Amethyst Chunk",
+            "count": 6
+          },
+          {
+            "key": "damagedflint",
+            "name": "Damaged Flint",
+            "count": 12
+          },
+          {
+            "key": "flockingweed",
+            "name": "Flockingweed",
+            "count": 45
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 12
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 120000
+          },
+          {
+            "key": "vajradaamethystgemstone",
+            "name": "Vajrada Amethyst Gemstone",
+            "count": 6
+          },
+          {
+            "key": "damagedflint",
+            "name": "Damaged Flint",
+            "count": 20
+          },
+          {
+            "key": "flockingweed",
+            "name": "Flockingweed",
+            "count": 60
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 24
+          }
+        ]
+      },
+      "talents": {
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 12500
+          },
+          {
+            "key": "teachingsofglory",
+            "name": "Teachings of Glory",
+            "count": 3
+          },
+          {
+            "key": "etherealglimmershard",
+            "name": "Ethereal Glimmershard",
+            "count": 6
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 17500
+          },
+          {
+            "key": "guidetoglory",
+            "name": "Guide to Glory",
+            "count": 2
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 3
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 25000
+          },
+          {
+            "key": "guidetoglory",
+            "name": "Guide to Glory",
+            "count": 4
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 4
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 30000
+          },
+          {
+            "key": "guidetoglory",
+            "name": "Guide to Glory",
+            "count": 6
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 6
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 37500
+          },
+          {
+            "key": "guidetoglory",
+            "name": "Guide to Glory",
+            "count": 9
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 9
+          }
+        ],
+        "7": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 120000
+          },
+          {
+            "key": "philosophiesofglory",
+            "name": "Philosophies of Glory",
+            "count": 4
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 4
+          },
+          {
+            "key": "twistedwitheredbranch",
+            "name": "Twisted Withered Branch",
+            "count": 1
+          }
+        ],
+        "8": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 260000
+          },
+          {
+            "key": "philosophiesofglory",
+            "name": "Philosophies of Glory",
+            "count": 6
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 6
+          },
+          {
+            "key": "twistedwitheredbranch",
+            "name": "Twisted Withered Branch",
+            "count": 1
+          }
+        ],
+        "9": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 450000
+          },
+          {
+            "key": "philosophiesofglory",
+            "name": "Philosophies of Glory",
+            "count": 12
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 9
+          },
+          {
+            "key": "twistedwitheredbranch",
+            "name": "Twisted Withered Branch",
+            "count": 2
+          }
+        ],
+        "10": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 700000
+          },
+          {
+            "key": "philosophiesofglory",
+            "name": "Philosophies of Glory",
+            "count": 16
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 12
+          },
+          {
+            "key": "twistedwitheredbranch",
+            "name": "Twisted Withered Branch",
+            "count": 2
+          },
+          {
+            "key": "crownofinsight",
+            "name": "Crown of Insight",
+            "count": 1
+          }
+        ]
+      }
     }
   },
   "weapons": {
@@ -2644,6 +3344,36 @@
       "substatType": "CRIT DMG",
       "stats": {},
       "version": "7.2"
+    },
+    "Silverdawn": {
+      "name": "Silverdawn",
+      "rarity": 5,
+      "type": "Bow",
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Ullr.png",
+      "id": "Bow_Ullr",
+      "substatType": "CRIT DMG",
+      "stats": {},
+      "version": "7.3"
+    },
+    "TorrentsofSpring": {
+      "name": "Torrents of Spring",
+      "rarity": 5,
+      "type": "Claymore",
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Anchor.png",
+      "id": "Claymore_Anchor",
+      "substatType": "ATK%",
+      "stats": {},
+      "version": "7.3"
+    },
+    "BlazingLionfang": {
+      "name": "Blazing Lionfang",
+      "rarity": 4,
+      "type": "Claymore",
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_NatlanEventVennessa.png",
+      "id": "Claymore_NatlanEventVennessa",
+      "substatType": "Energy Recharge",
+      "stats": {},
+      "version": "7.3"
     }
   },
   "weaponRequirements": {
@@ -5230,6 +5960,414 @@
           }
         ]
       }
+    },
+    "Silverdawn": {
+      "ascension": {
+        "1": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 10000
+          },
+          {
+            "key": "thefrostemperorsrevival",
+            "name": "The Frost Emperor's Revival",
+            "count": 5
+          },
+          {
+            "key": "snowbornheartshard",
+            "name": "Snowborn Heartshard",
+            "count": 5
+          },
+          {
+            "key": "etherealglimmershard",
+            "name": "Ethereal Glimmershard",
+            "count": 3
+          }
+        ],
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 20000
+          },
+          {
+            "key": "thefrostemperorsceremony",
+            "name": "The Frost Emperor's Ceremony",
+            "count": 5
+          },
+          {
+            "key": "snowbornheartshard",
+            "name": "Snowborn Heartshard",
+            "count": 18
+          },
+          {
+            "key": "etherealglimmershard",
+            "name": "Ethereal Glimmershard",
+            "count": 12
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 30000
+          },
+          {
+            "key": "thefrostemperorsceremony",
+            "name": "The Frost Emperor's Ceremony",
+            "count": 9
+          },
+          {
+            "key": "snowbornmirrorheart",
+            "name": "Snowborn Mirrorheart",
+            "count": 9
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 9
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 45000
+          },
+          {
+            "key": "thefrostemperorslament",
+            "name": "The Frost Emperor's Lament",
+            "count": 5
+          },
+          {
+            "key": "snowbornmirrorheart",
+            "name": "Snowborn Mirrorheart",
+            "count": 18
+          },
+          {
+            "key": "etherealcrystal",
+            "name": "Ethereal Crystal",
+            "count": 14
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 55000
+          },
+          {
+            "key": "thefrostemperorslament",
+            "name": "The Frost Emperor's Lament",
+            "count": 9
+          },
+          {
+            "key": "snowbornheartofignorance",
+            "name": "Snowborn Heart of Ignorance",
+            "count": 14
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 9
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 65000
+          },
+          {
+            "key": "thefrostemperorsfarewell",
+            "name": "The Frost Emperor's Farewell",
+            "count": 6
+          },
+          {
+            "key": "snowbornheartofignorance",
+            "name": "Snowborn Heart of Ignorance",
+            "count": 27
+          },
+          {
+            "key": "etherealcrystalscalestone",
+            "name": "Ethereal Crystalscale Stone",
+            "count": 18
+          }
+        ]
+      }
+    },
+    "Torrents of Spring": {
+      "ascension": {
+        "1": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 10000
+          },
+          {
+            "key": "riseofthepalestararmy",
+            "name": "Rise of the Pale Star Army",
+            "count": 5
+          },
+          {
+            "key": "accretedfragment",
+            "name": "Accreted Fragment",
+            "count": 5
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 3
+          }
+        ],
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 20000
+          },
+          {
+            "key": "musterofthepalestararmy",
+            "name": "Muster of the Pale Star Army",
+            "count": 5
+          },
+          {
+            "key": "accretedfragment",
+            "name": "Accreted Fragment",
+            "count": 18
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 12
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 30000
+          },
+          {
+            "key": "musterofthepalestararmy",
+            "name": "Muster of the Pale Star Army",
+            "count": 9
+          },
+          {
+            "key": "accretedmass",
+            "name": "Accreted Mass",
+            "count": 9
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 9
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 45000
+          },
+          {
+            "key": "clarionofthepalestararmy",
+            "name": "Clarion of the Pale Star Army",
+            "count": 5
+          },
+          {
+            "key": "accretedmass",
+            "name": "Accreted Mass",
+            "count": 18
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 14
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 55000
+          },
+          {
+            "key": "clarionofthepalestararmy",
+            "name": "Clarion of the Pale Star Army",
+            "count": 9
+          },
+          {
+            "key": "accretedgrowth",
+            "name": "Accreted Growth",
+            "count": 14
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 9
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 65000
+          },
+          {
+            "key": "triumphofthepalestararmy",
+            "name": "Triumph of the Pale Star Army",
+            "count": 6
+          },
+          {
+            "key": "accretedgrowth",
+            "name": "Accreted Growth",
+            "count": 27
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 18
+          }
+        ]
+      }
+    },
+    "Blazing Lionfang": {
+      "ascension": {
+        "1": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 5000
+          },
+          {
+            "key": "blazingsacrificialheartsterror",
+            "name": "Blazing Sacrificial Heart's Terror",
+            "count": 3
+          },
+          {
+            "key": "snowbornheartshard",
+            "name": "Snowborn Heartshard",
+            "count": 3
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 2
+          }
+        ],
+        "2": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 15000
+          },
+          {
+            "key": "blazingsacrificialheartshesitance",
+            "name": "Blazing Sacrificial Heart's Hesitance",
+            "count": 3
+          },
+          {
+            "key": "snowbornheartshard",
+            "name": "Snowborn Heartshard",
+            "count": 12
+          },
+          {
+            "key": "chimericcore",
+            "name": "Chimeric Core",
+            "count": 8
+          }
+        ],
+        "3": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 20000
+          },
+          {
+            "key": "blazingsacrificialheartshesitance",
+            "name": "Blazing Sacrificial Heart's Hesitance",
+            "count": 6
+          },
+          {
+            "key": "snowbornmirrorheart",
+            "name": "Snowborn Mirrorheart",
+            "count": 6
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 6
+          }
+        ],
+        "4": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 30000
+          },
+          {
+            "key": "blazingsacrificialheartsresolve",
+            "name": "Blazing Sacrificial Heart's Resolve",
+            "count": 3
+          },
+          {
+            "key": "snowbornmirrorheart",
+            "name": "Snowborn Mirrorheart",
+            "count": 12
+          },
+          {
+            "key": "symbioticchimericnucleus",
+            "name": "Symbiotic Chimeric Nucleus",
+            "count": 9
+          }
+        ],
+        "5": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 35000
+          },
+          {
+            "key": "blazingsacrificialheartsresolve",
+            "name": "Blazing Sacrificial Heart's Resolve",
+            "count": 6
+          },
+          {
+            "key": "snowbornheartofignorance",
+            "name": "Snowborn Heart of Ignorance",
+            "count": 9
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 6
+          }
+        ],
+        "6": [
+          {
+            "key": "mora",
+            "name": "Mora",
+            "count": 45000
+          },
+          {
+            "key": "blazingsacrificialheartssplendor",
+            "name": "Blazing Sacrificial Heart's Splendor",
+            "count": 4
+          },
+          {
+            "key": "snowbornheartofignorance",
+            "name": "Snowborn Heart of Ignorance",
+            "count": 18
+          },
+          {
+            "key": "primechimericnexus",
+            "name": "Prime Chimeric Nexus",
+            "count": 12
+          }
+        ]
+      }
     }
   },
   "artifacts": {
@@ -5291,6 +6429,36 @@
         "filename_sands": "UI_RelicIcon_15048_5",
         "filename_goblet": "UI_RelicIcon_15048_1",
         "filename_circlet": "UI_RelicIcon_15048_3"
+      }
+    },
+    "EpochalAdvent": {
+      "name": "Epochal Advent",
+      "icons": {
+        "flower": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_4.png",
+        "plume": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_2.png",
+        "sands": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_5.png",
+        "goblet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_1.png",
+        "circlet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15049_3.png",
+        "filename_flower": "UI_RelicIcon_15049_4",
+        "filename_plume": "UI_RelicIcon_15049_2",
+        "filename_sands": "UI_RelicIcon_15049_5",
+        "filename_goblet": "UI_RelicIcon_15049_1",
+        "filename_circlet": "UI_RelicIcon_15049_3"
+      }
+    },
+    "EmpyreanSojourn": {
+      "name": "Empyrean Sojourn",
+      "icons": {
+        "flower": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_4.png",
+        "plume": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_2.png",
+        "sands": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_5.png",
+        "goblet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_1.png",
+        "circlet": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15050_3.png",
+        "filename_flower": "UI_RelicIcon_15050_4",
+        "filename_plume": "UI_RelicIcon_15050_2",
+        "filename_sands": "UI_RelicIcon_15050_5",
+        "filename_goblet": "UI_RelicIcon_15050_1",
+        "filename_circlet": "UI_RelicIcon_15050_3"
       }
     }
   },
@@ -5959,6 +7127,53 @@
       "sortGroup": 100,
       "sortRank": 112158,
       "localExt": ".png"
+    },
+    "effulgentillusionsarmor": {
+      "id": "113094",
+      "name": "Effulgent Illusion's Armor",
+      "rarity": 5,
+      "sources": [
+        "Lv. 70+ Matrix of Eternally Transcendent Algorithms Challenge Reward",
+        "Obtained from the Crafting Bench Conversion Tab"
+      ],
+      "sortGroup": 200,
+      "sortRank": 113094,
+      "localExt": ".png"
+    },
+    "effulgentillusionscrown": {
+      "id": "113095",
+      "name": "Effulgent Illusion's Crown",
+      "rarity": 5,
+      "sources": [
+        "Lv. 70+ Matrix of Eternally Transcendent Algorithms Challenge Reward",
+        "Obtained from the Crafting Bench Conversion Tab"
+      ],
+      "sortGroup": 200,
+      "sortRank": 113095,
+      "localExt": ".png"
+    },
+    "effulgentillusionsessence": {
+      "id": "113096",
+      "name": "Effulgent Illusion's Essence",
+      "rarity": 5,
+      "sources": [
+        "Lv. 70+ Matrix of Eternally Transcendent Algorithms Challenge Reward",
+        "Obtained from the Crafting Bench Conversion Tab"
+      ],
+      "sortGroup": 200,
+      "sortRank": 113096,
+      "localExt": ".png"
+    },
+    "damagedflint": {
+      "id": "113097",
+      "name": "Damaged Flint",
+      "rarity": 4,
+      "sources": [
+        "Dropped by Lv. 30+ Chimeric Shellspinners"
+      ],
+      "sortGroup": 300,
+      "sortRank": 113097,
+      "localExt": ".png"
     }
   },
   "bossMappings": {
@@ -5992,6 +7207,64 @@
         "varunadalazuritechunk",
         "varunadalazuritefragment",
         "varunadalazuritesliver"
+      ]
+    },
+    "damagedflint": {
+      "enemyName": "Chimeric Shellspinner",
+      "drops": [
+        "damagedflint"
+      ],
+      "gems": [
+        "agnidusagategemstone",
+        "agnidusagatechunk",
+        "agnidusagatefragment",
+        "agnidusagatesliver",
+        "shivadajadegemstone",
+        "shivadajadechunk",
+        "shivadajadefragment",
+        "shivadajadesliver"
+      ]
+    },
+    "effulgentillusionsarmor": {
+      "enemyName": "Matrix of Eternally Transcendent Algorithms",
+      "drops": [
+        "effulgentillusionsarmor",
+        "effulgentillusionscrown",
+        "effulgentillusionsessence"
+      ],
+      "gems": [
+        "shivadajadegemstone",
+        "shivadajadechunk",
+        "shivadajadefragment",
+        "shivadajadesliver"
+      ]
+    },
+    "effulgentillusionscrown": {
+      "enemyName": "Matrix of Eternally Transcendent Algorithms",
+      "drops": [
+        "effulgentillusionsarmor",
+        "effulgentillusionscrown",
+        "effulgentillusionsessence"
+      ],
+      "gems": [
+        "shivadajadegemstone",
+        "shivadajadechunk",
+        "shivadajadefragment",
+        "shivadajadesliver"
+      ]
+    },
+    "effulgentillusionsessence": {
+      "enemyName": "Matrix of Eternally Transcendent Algorithms",
+      "drops": [
+        "effulgentillusionsarmor",
+        "effulgentillusionscrown",
+        "effulgentillusionsessence"
+      ],
+      "gems": [
+        "shivadajadegemstone",
+        "shivadajadechunk",
+        "shivadajadefragment",
+        "shivadajadesliver"
       ]
     }
   }

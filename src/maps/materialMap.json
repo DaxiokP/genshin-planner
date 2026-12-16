@@ -6294,5 +6294,52 @@
     "sortGroup": 100,
     "sortRank": 112158,
     "localExt": ".png"
+  },
+  "effulgentillusionsarmor": {
+    "id": "113094",
+    "name": "Effulgent Illusion's Armor",
+    "rarity": 5,
+    "sources": [
+      "Lv. 70+ Matrix of Eternally Transcendent Algorithms Challenge Reward",
+      "Obtained from the Crafting Bench Conversion Tab"
+    ],
+    "sortGroup": 200,
+    "sortRank": 113094,
+    "localExt": ".png"
+  },
+  "effulgentillusionscrown": {
+    "id": "113095",
+    "name": "Effulgent Illusion's Crown",
+    "rarity": 5,
+    "sources": [
+      "Lv. 70+ Matrix of Eternally Transcendent Algorithms Challenge Reward",
+      "Obtained from the Crafting Bench Conversion Tab"
+    ],
+    "sortGroup": 200,
+    "sortRank": 113095,
+    "localExt": ".png"
+  },
+  "effulgentillusionsessence": {
+    "id": "113096",
+    "name": "Effulgent Illusion's Essence",
+    "rarity": 5,
+    "sources": [
+      "Lv. 70+ Matrix of Eternally Transcendent Algorithms Challenge Reward",
+      "Obtained from the Crafting Bench Conversion Tab"
+    ],
+    "sortGroup": 200,
+    "sortRank": 113096,
+    "localExt": ".png"
+  },
+  "damagedflint": {
+    "id": "113097",
+    "name": "Damaged Flint",
+    "rarity": 4,
+    "sources": [
+      "Dropped by Lv. 30+ Chimeric Shellspinners"
+    ],
+    "sortGroup": 300,
+    "sortRank": 113097,
+    "localExt": ".png"
   }
 }

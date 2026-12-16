@@ -1476,5 +1476,63 @@
       "varunadalazuritefragment",
       "varunadalazuritesliver"
     ]
+  },
+  "damagedflint": {
+    "enemyName": "Chimeric Shellspinner",
+    "drops": [
+      "damagedflint"
+    ],
+    "gems": [
+      "agnidusagategemstone",
+      "agnidusagatechunk",
+      "agnidusagatefragment",
+      "agnidusagatesliver",
+      "shivadajadegemstone",
+      "shivadajadechunk",
+      "shivadajadefragment",
+      "shivadajadesliver"
+    ]
+  },
+  "effulgentillusionsarmor": {
+    "enemyName": "Matrix of Eternally Transcendent Algorithms",
+    "drops": [
+      "effulgentillusionsarmor",
+      "effulgentillusionscrown",
+      "effulgentillusionsessence"
+    ],
+    "gems": [
+      "shivadajadegemstone",
+      "shivadajadechunk",
+      "shivadajadefragment",
+      "shivadajadesliver"
+    ]
+  },
+  "effulgentillusionscrown": {
+    "enemyName": "Matrix of Eternally Transcendent Algorithms",
+    "drops": [
+      "effulgentillusionsarmor",
+      "effulgentillusionscrown",
+      "effulgentillusionsessence"
+    ],
+    "gems": [
+      "shivadajadegemstone",
+      "shivadajadechunk",
+      "shivadajadefragment",
+      "shivadajadesliver"
+    ]
+  },
+  "effulgentillusionsessence": {
+    "enemyName": "Matrix of Eternally Transcendent Algorithms",
+    "drops": [
+      "effulgentillusionsarmor",
+      "effulgentillusionscrown",
+      "effulgentillusionsessence"
+    ],
+    "gems": [
+      "shivadajadegemstone",
+      "shivadajadechunk",
+      "shivadajadefragment",
+      "shivadajadesliver"
+    ]
   }
 }
